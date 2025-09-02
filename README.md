@@ -37,6 +37,3 @@ npm run build
 ```sh
 npm run lint
 ```
-# staj1
-# staj1
-# staj1
